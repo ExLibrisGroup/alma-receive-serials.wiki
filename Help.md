@@ -52,8 +52,11 @@ You may receive items into one or more locations. Start by selecting the holding
 
 You can add additional locations by clicking the _Add location_ button.
 
+![Location](images/location.png)
+
 When you're ready to receive the items, click the _Receive new items_ button. The app will create the new items according to the details provided, receive them in the PO Line, and update the holding records with the new summaries.
 
-![Location](images/location.png)
+![Response](images/response.png)
+
 
 
