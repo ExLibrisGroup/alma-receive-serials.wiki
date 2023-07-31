@@ -2,6 +2,7 @@
 - [Introduction](#introduction)
 - [Search for a PO Line](#search-for-a-po-line)
 - [Receiving new items](#receiving-new-items)
+  * [Receiving Note](#receiving-note)
   * [Last Item](#last-item)
   * [Item Details](#item-details)
   * [Locations](#locations)
@@ -24,7 +25,7 @@ Select the PO Line for which you wish to receive new items, then click _Receive 
 
 The Receive New Item screen is split into several sections- the receiving note, information about the last received item, the item details, and locations.
 
-### Receving Note
+### Receiving Note
 This section displays the receiving note for the item. If there is no receiving note, the section does not display.
 
 ### Last Item
