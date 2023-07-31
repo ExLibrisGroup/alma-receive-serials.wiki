@@ -22,7 +22,10 @@ Select the PO Line for which you wish to receive new items, then click _Receive 
 
 ## Receiving new items
 
-The Receive New Item screen is split into several sections- information about the last received item, the item details, and locations.
+The Receive New Item screen is split into several sections- the receiving note, information about the last received item, the item details, and locations.
+
+### Receving Note
+This section displays the receiving note for the item. If there is no receiving note, the section does not display.
 
 ### Last Item
 This section shows the title and MMS ID of the bibliographic record and the description of the last item received. There is also the option to fill in the item details from the last item received by clicking the _Fill item template_ button.
